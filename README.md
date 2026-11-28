@@ -70,9 +70,104 @@ Interactive UI, particles, 3D cards and experiments
 - [Mesh3D Gallery](https://mesh3d.gallery/?utm_source=chatgpt.com)
 - [Three.js Website Inspiration](https://threejsai.com/website-inspiration/?utm_source=chatgpt.com)
 - [Spline Community](https://community.spline.design/?utm_source=chatgpt.com)
-- [WebGL Website Examples](https://save.design/elements/webgl-3d?utm_source=chatgpt.com)
+- [WebGL Website Examples](https://save.design/elements/webgl-3d?utm_source=chatg   
 
-ನ
+
+[Astro 3D portfolio | Astro](https://images.openai.com/static-rsc-4/nym8hLnxDqH8q1-EYc4GA7xdAGsdP9TCcesfEqolsBhH2Hox3siAZW64fyZ5B19-MHN8lTPsDc9c1rKuEI0Hx3LapXO0geIyhqGZRyZdAyLZPIgQlcgfMkswYGkbgxPrHqGlNvuIs4rAxR9D0tOSUwK7u3Mn-qD29IoVpIIUUqc?purpose=inline)
+
+**1. 3D Portfolio – Galaxy & Glass UI**
+
+UI + 3D + Scroll interaction
+
+Galaxy background, floating skill orbs, 3D projects, glass UI, scrolling camera.
+
+[GitHub Repository](https://github.com/CodeItAlone/3D-portfolio?utm_source=chatgpt.com) · [Live Demo](https://3-d-portfolio-rho-neon.vercel.app/?utm_source=chatgpt.com)
+
+Begin by studying index.html, js/main.js and styles.
+
+[3D Interactive Mac Keyboard - Animations Templates - v0 by Vercel](https://images.openai.com/static-rsc-4/wSs0zgQbpidEuX7p3P47bVp0f9IehZRNrEb4DcwYO5m8L5BJj85t2TsQEthT42Wdg_GyKG-uyeIUTDj5wAAFhd6ASI6RTilsnfFRRykbunElkJWf1Bb4Pw5DlFLLbA5E5pPd02p815llMhuj5F9FkmWbe2E3fyUWuuFzNOPDNOo?purpose=inline)
+
+**2. Interactive 3D Keyboard Portfolio**
+
+Creative 3D UI
+
+Interactive keyboard, skills represented through keycaps and modern UI.
+
+[GitHub Repository](https://github.com/Naresh-Khatri/3d-portfolio?utm_source=chatgpt.com) · [Live Demo](https://nareshkhatri.dev/?utm_source=chatgpt.com)
+
+Useful for studying interactive 3D objects and hover interactions.
+
+[Diya's desk tour: Portfolio case study | Medium](https://images.openai.com/static-rsc-4/xPuhuMa8JZRocY5o9aNrJlJirsQ9_ooTPBS5Vdx6KXMB4L-4oC0wLQ5qohl2t0n9VBAUdogBPMnVjNFtHm-4PPWiDtMrdWHvDrCu3OAqn9M0SfN19hLD7oy4xAJ8ED4PkQ55uTQAB-dRzAPpyOXhLypjwViVGJVl75sMqozuDWM?purpose=inline)
+
+**3. Interactive 3D Workspace**
+
+3D environment + clickable objects
+
+3D room, desk, project wall, interactive objects and cinematic experience.
+
+[GitHub Repository](https://github.com/navairgap/3d-portfolio?utm_source=chatgpt.com) · [Live Demo](https://3d-portfolio-nav-8975.vercel.app/?utm_source=chatgpt.com)
+
+[Here is my coolest portfolio - DEV Community](https://images.openai.com/static-rsc-4/xrHa5F82psMrY6YZHrub30wquELKeY6mv-rbOTE-5Uil7Axj7ImeE2qXTgy2brcYrdSw0FpXb5iShEGQjXgFdYOrS81spxTE3KF3cQp36sOS-iypk_mYwHSICGSLpF_c8xhuHcNP-QheInS5MMwCg0eq8kLxY78uJ5e3DA-pmWk?purpose=inline)
+
+**4. Three.js Interactive Globe Website**
+
+Physics + WebGL
+
+Interactive globe, physics, custom shaders and navigation.
+
+[GitHub Repository](https://github.com/AirHua-byte/AirHua-byte.github.io?utm_source=chatgpt.com) · [Live Demo](https://airhua-byte.github.io?utm_source=chatgpt.com)
+
+[3D Portfolio Website using Three.js + R3F + GLSL + GSAP (Live Demo) - Showcase - three.js forum](https://images.openai.com/static-rsc-4/RztOLgliq3Lcm0zAwoIb3vaYHgUjF7f8jP-dO19uYSZndWAK3pR31-yuiLRPxbhDoUzvBa9KDs1XrqKcPfd56vK3Jvu4kSiBJzRFEyzcBqc4PQMd0271SPQonQ1pCi4snMwRj-eD9ddDQ3nZqtKEBSsGCrRB6HOsopKYKOlwpGo?purpose=inline)
+
+**5. React + Three.js Portfolio**
+
+Modern 3D development
+
+React, TypeScript, Three.js, GSAP and WebGL.
+
+[GitHub Repository](https://github.com/red1-for-hek/portfolio-website?utm_source=chatgpt.com) · [Live Demo](https://www.redoyanulhaque.me/?utm_source=chatgpt.com)
+
+These are real open-source repositories discovered on GitHub. Check each repository's license before reusing or publishing its code.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub+4
+
+
+
+
+[Learn to make pull requests using GitHub Codespaces and contribute to open source | Jessica Temporal](https://images.openai.com/static-rsc-4/K2BTh4piswQTcRxsoVfCulcDErEktmdH7A4Z5MMwVkY-oOal-NUHOL_Xggo_1mX6mfUrPvjof_0Kvb3sKJcbKruF4X2kMA5ngA8D1xX22E32dNQkpd-zUmz6WnmhCWEpMfgXGdiYHXPPfw7GKff4K69YbZE2y60sXjs8tDA_Bs8?purpose=inline)
+
+**Step 1 — Fork**
+
+
+
+[8 populárnych IDE a editorov kódu | Skillmea](https://images.openai.com/static-rsc-4/K5X9CVUYNkYt9MrIC4QKg-ZEA75eaGqJGkNFzTVaHN0TlW7n65dn7wkTMlbjvYwy7HX_5sQbTr6_xDa-805jho6t_LJFJfFbyS3o5HP3v-j4qXbuKbr1aVPdbJtrFVYvanLm3FlF8pxHJ5rEppODqtBSrNmA_6DMhveyInFtZM0?purpose=inline)
+
+**Step 2 — Clone**
+
+
+
+[Best way to create a React app 2025](https://images.openai.com/static-rsc-4/WMVpb-8Z_9DzSEb3rcykYBrKSlyZxR8AJo1HVpTSArLSHq_ayD5MINTUaECyQ7BAB3FcaVtR-MBLi6LU2Ayg4Z3G4cMdC0bLVk3323s3btSqs_AitDNu5LLpB1Qkqvu_KcDLGMru4fUoZSvAozIya3mX0QgyzP4Xkwc_PDlpk3Q?purpose=inline)
+
+**Step 3 — Run**
+
+
+
+[The Power of 3D on the Web and Introduction to Three.js - DEV Community](https://images.openai.com/static-rsc-4/nhy2XJ_OAcZYFUs95XsIoIUiyAuCU1fiSA0a9gY-N_e4pH-tjnDw7xF9QIPBOAqU64uYrD-5pvtmC9vhP84uixbkB2eSQwEStL9q--XxwysEKKS7kfdUT7Pt55vCP2h9-mHMlkENo9xavlB9lrEaMsYs4-AifjJJ91e7U6iaFYU?purpose=inline)
+
+**Step 4 — Study**
+
+3D scene, camera, lighting, animations, CSS, buttons and UI code 
+
+[WebGL Robot Interaction - Awwwards](https://images.openai.com/static-rsc-4/JjSWy2vbIA3VwitPB7k3KawAVaJCpShrgikRujy2fqoDETYZa7O-ZPoPUvbCB_KUasU57_F_YNrxJ6jNLr04-Y5hdgQXkvRqirU2CXiTr2iYC50JfHCMrIzpnTCGZZNeNEIT_ERt5RJ8wpIa1RzrB2kJIcTY7lhxCVYW7Iui9Gw?purpose=inline)
+
+**Step 5 — Modify**
+
+AI  design, UI, 3D models, animation ಮತ್ತು website functionalit 
+
+[GitHub - hovinhthanh7893/portfolio: Responsive Portfolio Website using pure HTML, CSS, JavaScript and deployed with GitHub Pages. No framework and No external deployment platform needed. Integrated Three.js for 3D animated background. Give it a star 🌟 if you find it useful · GitHub](https://images.openai.com/static-rsc-4/dvzbW-ZUUGnUb9D5PnfNYJbTH4cImqVgIAPz0fO4yy2l7VfE4umqT1elOq5gxNpbytBTfK8-soZGpydllcTq36pHJQoOHaVrtrJ9N6opjxxKiIL-FIDxhjphHLX7eIcV0q5qnFEGdj8aJn9i-h8b-68vWxh4aNV5cCSuMqYG6U8?purpose=inline)
+
 
 
    Explore these open-source GitHub repositories to learn, build, customize and develop interactive 3D websites and modern 3D UI: [Bruno Simon 3D Portfolio](https://github.com/bruno-simon/folio-2019?utm_source=chatgpt.com), [3D Portfolio](https://github.com/CodeItAlone/3D-portfolio?utm_source=chatgpt.com), [Interactive 3D Keyboard Portfolio](https://github.com/Naresh-Khatri/3d-portfolio?utm_source=chatgpt.com), [Interactive 3D Workspace](https://github.com/navairgap/3d-portfolio?utm_source=chatgpt.com), [Three.js Interactive Globe](https://github.com/AirHua-byte/AirHua-byte.github.io?utm_source=chatgpt.com), [React + Three.js Portfolio](https://github.com/red1-for-hek/portfolio-website?utm_source=chatgpt.com), [Three.js Official Examples](https://github.com/mrdoob/three.js?utm_source=chatgpt.com), [React Three Fiber](https://github.com/pmndrs/react-three-fiber?utm_source=chatgpt.com), [Drei](https://github.com/pmndrs/drei?utm_source=chatgpt.com), [Three.js Journey](https://threejs-journey.com/?utm_source=chatgpt.com), [Spline Community](https://community.spline.design/?utm_source=chatgpt.com), [Awwwards](https://www.awwwards.com/websites/?utm_source=chatgpt.com), [The FWA](https://thefwa.com/?utm_source=chatgpt.com), [Webflow Showcase](https://webflow.com/made-in-webflow?utm_source=chatgpt.com), [Mesh3D Gallery](https://mesh3d.gallery/?utm_source=chatgpt.com), [WebGL Inspiration](https://threejsai.com/website-inspiration/?utm_source=chatgpt.com), [Lusion](https://lusion.co/?utm_source=chatgpt.com), [Active Theory](https://activetheory.net/?utm_source=chatgpt.com), [Immersive Garden](https://immersive-g.com/?utm_source=chatgpt.com), [RESN](https://resn.co.nz/?utm_source=chatgpt.com), [Unseen Studio](https://unseen.co/?utm_source=chatgpt.com), and [Spline](https://spline.design/?utm_source=chatgpt.com).
