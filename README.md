@@ -3,6 +3,19 @@
 
 ## **3D UI website references**
 
+3d_web_hub 
+ThreeD Web Hub
+2 posts
+0 followers
+0 following
+Designing Websites Beyond the Ordinary
+🌐 3D Web Animations
+⚡web & mobile Apps • Modern UI/UX
+🚀 Turning Ideas into... 
+more
+https://www.instagram.com/reel/DgXlpL3ypK4/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
+https://www.instagram.com/reel/DgXlpL3ypK4/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
+
 ### recommendation:references
 
 [Homsky for Vision OS - Spatial UI Design by Ihya Fathurr 🤖 for Vektora on Dribbble](https://images.openai.com/static-rsc-4/4gVMFayywm97j10FY7gKzA-Z8nJvPfCbrbm6l7YSX2nEcDhuw0pvg1HUYI52dBJ1CeJlUtEUy_IouSrqHxfCzIlFf0A3PW7pffqULFVfrNBytPVDtT7Uj2QdHvzt6XYSuc4WGLAJv13Br5XdGIpIej8e7BT5dbFqgeHqpdfkSq8?purpose=inline)
